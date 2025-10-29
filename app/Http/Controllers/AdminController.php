@@ -273,7 +273,7 @@ namespace App\Http\Controllers;
                 $file->storeAs('public/uploads', $new_file_name);
             
                 // Obtener la URL completa de la imagen
-                $image_url = Storage::url('uploads/' . $new_file_name);
+                $image_url = Storage::url('public/uploads/' . $new_file_name);
             
                 $producto = new Producto();
                 if($es_promocion ===1){
@@ -371,7 +371,7 @@ namespace App\Http\Controllers;
                             $file_ext = $file->getClientOriginalExtension();
                             $new_file_name = uniqid('', true) . '.' . $file_ext;
                             Storage::disk('public')->putFileAs('uploads', $file, $new_file_name);
-                            $image_url = asset('storage/uploads/' . $new_file_name);
+                            $image_url = asset('public/uploads/' . $new_file_name);
                         }else{
                             $image_url = $request->input('imagen_actual');
                         }

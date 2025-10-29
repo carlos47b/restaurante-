@@ -13,7 +13,7 @@
 <x-guest-layout >
     <x-authentication-card >
         <x-slot name="logo">
-            <b>BonHouse</b> 
+            <b>Restaurante</b> 
         </x-slot>
 
         <x-validation-errors class="mb-4" />

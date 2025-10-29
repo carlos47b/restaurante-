@@ -35,7 +35,7 @@
     font-size: 3rem;
     font-weight: 700;
     margin-bottom: 40px;
-    color: #c43f3f;
+    color: #eeeeeeff;
 
 }
 
@@ -51,7 +51,7 @@
 .titulo-promociones {
         font-size: 76px; /* Tamaño de fuente más grande */
         font-family: 'Cursive', cursive; /* Cambia la fuente a un estilo más vintage */
-        color: #8B4513; /* Color marrón para un aspecto vintage */
+        color: #e7e5e3ff; /* Color marrón para un aspecto vintage */
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra de texto para un efecto más interesante */
 }
 
@@ -83,17 +83,17 @@
         </div>
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img src="{{ asset('imgC/cafe2.jpg') }}" class="d-block h-100 w-100" alt="...">
+                <img src="{{ asset('imgC/restaurante.jpg') }}" class="d-block h-100 w-100" alt="...">
                 <div class="carousel-caption d-flex justify-content-center align-items-center">
                     <div style="margin-bottom: 25%">
                         <div class="container mt-5">
                             @if (Route::has('login'))
                                     @auth
-                                        <h1 class="titulo-promociones mb-4">Bienvenido a BonHouse, {{ auth()->user()->name }}</h1>
-                                        <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">
+                                        <h1 class="titulo-promociones mb-4">Bienvenido al Restaurante, {{ auth()->user()->name }}</h1>
+                                      <!--  <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse"style="width: 96px">-->
                                         @else
-                                        <h1 class="titulo-promociones mb-4">Bienvenido a BonHouse</h1>
-                                        <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">
+                                        <h1 class="titulo-promociones mb-4">Bienvenido al Restaurante</h1>
+                                      <!--   <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">-->
                                         @endauth
                                     @endif
                         </div>
@@ -101,17 +101,17 @@
                 </div>
             </div>
             <div class="carousel-item">
-                <img src="{{ asset('imgC/cafe1.jpg') }}" class="d-block h-100 w-100" alt="...">
+                <img src="{{ asset('imgC/restaurante.jpg') }}" class="d-block h-100 w-100" alt="...">
                 <div class="carousel-caption d-flex justify-content-center align-items-center">
                     <div style="margin-bottom: 25%">
                         <div class="container mt-5">
                             @if (Route::has('login'))
                                 @auth
-                                    <h1 class="titulo-promociones mb-4">Bienvenido a BonHouse, {{ auth()->user()->name }}</h1>
-                                    <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">
+                                    <h1 class="titulo-promociones mb-4">Bienvenido al Restaurante, {{ auth()->user()->name }}</h1>
+                                    <!--<img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">-->
                                     @else
-                                    <h1 class="titulo-promociones mb-4">Bienvenido a BonHouse</h1>
-                                    <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">
+                                    <h1 class="titulo-promociones mb-4">Bienvenido al Restaurante</h1>
+                                    <!-- <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">-->
                                     @endauth
                                 @endif
                         </div>
@@ -119,17 +119,17 @@
                 </div>
             </div>
             <div class="carousel-item">
-                <img src="{{ asset('imgC/cafe3.jpg') }}" class="d-block h-100 w-100" alt="...">
+                <img src="{{ asset('imgC/restaurante.jpg') }}" class="d-block h-100 w-100" alt="...">
                 <div class="carousel-caption d-flex justify-content-center align-items-center">
                     <div style="margin-bottom: 25%">
                         <div class="container mt-5">
                             @if (Route::has('login'))
                                 @auth
-                                    <h1 class="titulo-promociones mb-4">Bienvenido a BonHouse, {{ auth()->user()->name }} </h1>
-                                    <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">
+                                    <h1 class="titulo-promociones mb-4">Bienvenido al Restaurante, {{ auth()->user()->name }} </h1>
+                                    <!--<img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">-->
                                     @else
-                                    <h1 class="titulo-promociones mb-4">Bienvenido a BonHouse</h1>
-                                    <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">
+                                    <h1 class="titulo-promociones mb-4">Bienvenido al Restaurante</h1>
+                                    <!-- <img src="{{ asset('imgC/logo1.jpeg') }}" class="d-block mx-auto img-logo " alt="Logo BonHouse" style="width: 96px">-->
                                 @endauth
                             @endif
                         </div>

@@ -65,8 +65,8 @@
         <div class="form-group row mt-3">
             <label for="image_url" class="col-sm-3 col-form-label"><i class="fas fa-image"></i> Subir imagen:</label>
             <div class="col-sm-9">
-                <input type="hidden" name="imagen_actual" value="{{ $producto->image_url }}">
-                <img src="{{ $producto->image_url }}" alt="Imagen del Producto" style="max-width: 25%;">
+                <input type="hidden" name="imagen_actual" value="{{ asset('storage/' . $producto->image_url) }}">
+                <img src="{{ asset('storage/' . $producto->image_url) }}" alt="{{ $producto->nombre }}" style="max-width: 25%;">
                 <input type="file" class="form-control" id="image_url" name="image_url" accept="image/*">
             </div>
         </div>
