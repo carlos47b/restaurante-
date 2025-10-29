@@ -172,28 +172,16 @@
                     </li>
 
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="/login" role="button"
-                            aria-expanded="false">Pedidos</a>
-                        <ul class="dropdown-menu">
+                       
                             <li>
-                                <a class="nav-link" href="/login">
-                                    <i class="fa-solid fa-cart-shopping"></i> Pedidos en Evento
+                                <a class="nav-link" href="{{ route('home.carrito') }}">
+                                    <i class="fa-solid fa-cart-shopping"></i> Pedido
                                     @if(session()->has('carrito'))
                                     <span class="badge bg-danger">{{ count(session('carrito')) }}</span>
                                     @endif
                                 </a>
                             </li>
 
-
-                            <li>
-
-                                <a class="nav-link" href="/login" role="button" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                    <i class="fas fa-clipboard-list"></i> Atender Pedidos
-                                </a>
-
-                            </li>
-                        </ul>
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="/login" role="button"
